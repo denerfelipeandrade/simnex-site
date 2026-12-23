@@ -108,6 +108,7 @@
   .cab p{color:var(--muted);margin-top:16px;font-size:18px}
 
   .pilares{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:64px}
+  .pilares .pilar:last-child:nth-child(odd){grid-column:1 / -1;max-width:calc(50% - 13px);margin-inline:auto}
   .pilar{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px;display:grid;
     grid-template-columns:1fr;gap:22px;transition:transform .18s ease,box-shadow .2s ease}
   .pilar:hover{transform:translateY(-4px);box-shadow:0 22px 52px rgba(23,56,49,.1)}
@@ -206,6 +207,7 @@
     .topo{height:64px}
     .hero .wrap{padding:24px 20px 44px}
     .pilares{grid-template-columns:1fr}
+    .pilares .pilar:last-child:nth-child(odd){max-width:none;margin-inline:0}
     .planos{grid-template-columns:1fr;max-width:420px;margin-top:44px}
     .acoes-topo .btn-sec{display:none}
     h1{font-size:clamp(27px,7.4vw,36px);letter-spacing:-.6px}
@@ -287,6 +289,19 @@
 
       <div class="pilar">
         <div class="top">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 9.5h19M6 15.5h5"/></svg></div>
+          <div><h3>Financeiro e Pix</h3><p>Acompanhe os recebimentos e gere cobranças com Pix copia e cola, sem sair do sistema.</p></div>
+        </div>
+        <div class="mini">
+          <div class="mh"><b>Recebimentos</b><span class="tag">maio</span></div>
+          <div class="nfrow"><span class="nf">Pix · Ana P.</span><span class="dt">22/05</span><span class="vl">R$ 200,00</span></div>
+          <div class="nfrow"><span class="nf">Pix · Carlos M.</span><span class="dt">21/05</span><span class="vl">R$ 200,00</span></div>
+          <div class="nfrow"><span class="nf">Dinheiro · Beatriz S.</span><span class="dt">20/05</span><span class="vl">R$ 180,00</span></div>
+        </div>
+      </div>
+
+      <div class="pilar">
+        <div class="top">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H9l-4 3z"/></svg></div>
           <div><h3>Comunicação com pacientes</h3><p>Envie lembretes de consulta e cobranças por e-mail, com consentimento, mantendo um cuidado próximo.</p></div>
         </div>
@@ -356,7 +371,7 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Agenda completa e agendamento online</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Pacientes e histórico</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Financeiro e Pix</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Lembretes de consulta</li>
+          <li class="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>Lembretes de consulta</li>
           <li class="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>Emissão de nota fiscal</li>
         </ul>
         <a class="btn btn-ghost" href="https://app.simnex.com.br/#cadastro">Começar grátis</a>
@@ -368,6 +383,7 @@
         <div class="desc">Tudo do plano Grátis, com a emissão de nota fiscal (NFS-e) incluída.</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Tudo do plano Grátis</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Lembretes de consulta</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Emissão de nota fiscal (NFS-e)</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Notas agrupadas e regra automática</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Acesso do contador</li>
