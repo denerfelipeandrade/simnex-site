@@ -163,7 +163,7 @@
   .segcard b{font-size:16px;font-weight:800;color:var(--verde)}.segcard p{color:var(--muted);font-size:14.5px;margin-top:4px}
 
   /* preços */
-  .planos{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:780px;margin:58px auto 0}
+  .planos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1140px;margin:58px auto 0}
   .plano{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 30px;text-align:left;
     position:relative;display:flex;flex-direction:column}
   .plano.destaque{border:2px solid var(--teal);box-shadow:0 26px 62px rgba(23,56,49,.11)}
@@ -174,7 +174,7 @@
   .plano .preco .v{font-size:40px;font-weight:800;color:var(--verde);letter-spacing:-1.8px;line-height:1}
   .plano .preco .per{font-size:15px;color:var(--muted);font-weight:600}
   .plano .desc{color:var(--muted);font-size:14.5px;line-height:1.5;min-height:44px}
-  .plano ul{list-style:none;margin:22px 0 26px;display:grid;gap:13px;flex:1}
+  .plano ul{list-style:none;margin:22px 0 26px;display:grid;gap:13px;align-content:start;flex:1}
   .plano li{display:flex;gap:11px;align-items:flex-start;font-size:15px;color:var(--ink)}
   .plano li svg{width:19px;height:19px;color:var(--teal);flex-shrink:0;margin-top:2px}
   .plano li.off{color:var(--soft)}.plano li.off svg{color:#c7cfca}
@@ -199,6 +199,7 @@
     h1{max-width:22ch}.hero p.sub{max-width:54ch}
     .paraquem .wrap{grid-template-columns:1fr;gap:34px}
     .seg-grid{grid-template-columns:1fr}
+    .planos{grid-template-columns:1fr;max-width:420px}
     .menu a.lnk{display:none}
   }
   /* celular: tudo em 1 coluna, margens menores, tipos um pouco menores */
@@ -366,7 +367,7 @@
       <div class="plano">
         <h3>Básico</h3>
         <div class="preco"><span class="v">R$ 19,90</span><span class="per">/ mês</span></div>
-        <div class="desc">O essencial para organizar seu consultório, sem a parte fiscal.</div>
+        <div class="desc">O essencial para organizar a rotina do consultório.</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Agenda completa e agendamento online</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Pacientes e histórico</li>
@@ -378,20 +379,30 @@
       </div>
       <div class="plano destaque">
         <div class="selo">Recomendado</div>
-        <h3>Avançado</h3>
-        <div class="preco"><span class="v">R$ 49,90</span><span class="per">/ mês</span></div>
-        <div class="desc">Tudo do Básico, com lembretes e a emissão de nota fiscal (NFS-e).</div>
+        <h3>Intermediário</h3>
+        <div class="preco"><span class="v">R$ 39,90</span><span class="per">/ mês</span></div>
+        <div class="desc">O Básico com os lembretes automáticos de consulta.</div>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Tudo do plano Básico</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Lembretes de consulta</li>
+          <li class="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>Emissão de nota fiscal</li>
+        </ul>
+        <a class="btn btn-prim" href="https://app.simnex.com.br/#cadastro">Testar 30 dias grátis</a>
+      </div>
+      <div class="plano">
+        <h3>Avançado</h3>
+        <div class="preco"><span class="v">R$ 49,90</span><span class="per">/ mês</span></div>
+        <div class="desc">Tudo do Intermediário, com a emissão de nota fiscal (NFS-e).</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Tudo do plano Intermediário</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Emissão de nota fiscal (NFS-e)</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Notas agrupadas e regra automática</li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 12l6 6L20 6"/></svg>Acesso do contador</li>
         </ul>
-        <a class="btn btn-prim" href="https://app.simnex.com.br/#cadastro">Testar 30 dias grátis</a>
+        <a class="btn btn-ghost" href="https://app.simnex.com.br/#cadastro">Começar agora</a>
       </div>
     </div>
-    <div class="trial">Todo cadastro novo já começa com <b>30 dias grátis do plano Avançado</b>, com tudo incluído. Depois, é só escolher o Básico ou o Avançado.</div>
+    <div class="trial">Todo cadastro novo já começa com <b>30 dias grátis do plano Avançado</b>, com tudo incluído. Depois, é só escolher o Básico, o Intermediário ou o Avançado.</div>
   </div>
 </section>
 
